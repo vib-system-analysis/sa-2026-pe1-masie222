@@ -1,0 +1,17 @@
+flowchart LR
+  Candidate -->|резюме и согласие| Document_Store
+  Recruiter -->|загрузка вакансии и резюме| Document_Store
+  Vacancy_Source -->|текст вакансии| Vacancy_Normalizer
+  LLM_Provider -->|модельный ответ| Resume_Parser
+  LLM_Provider -->|модельный ответ| Vacancy_Normalizer
+  LLM_Provider -->|модельный ответ| Matcher_Scorer
+  LLM_Provider -->|текст объяснения| Explanation_Service
+  Document_Store -->|документ резюме| Resume_Parser
+  Resume_Parser -->|нормализованные факты| Fact_Store
+  Vacancy_Normalizer -->|требования вакансии| Fact_Store
+  Fact_Store -->|факты и требования| Matcher_Scorer
+  Matcher_Scorer -->|скор и gaps| Safety_Gate
+  Matcher_Scorer -->|скор и gaps| Explanation_Service
+  Safety_Gate -->|safety-вердикт| Ranking_UI
+  Explanation_Service -->|объяснение и источники| Ranking_UI
+  Ranking_UI -->|ранжированный shortlist| Recruiter
