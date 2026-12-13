@@ -29,6 +29,10 @@ jobs:
           PY
       - name: Require real field observations
         run: python tests/validate_field_observations.py
+      - name: Validate lab 4 graph
+        run: |
+          python tests/validate_lab4.py
+          python lab4_graph/analyze.py --render-mermaid lab4_graph/graph.mmd
 
       - name: Validate required lab files
         run: |

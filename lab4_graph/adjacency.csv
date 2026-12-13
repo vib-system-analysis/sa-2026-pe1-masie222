@@ -1,0 +1,13 @@
+source,Candidate,Recruiter,Vacancy_Source,LLM_Provider,Document_Store,Resume_Parser,Vacancy_Normalizer,Fact_Store,Matcher_Scorer,Safety_Gate,Explanation_Service,Ranking_UI
+Candidate,0,0,0,0,1,0,0,0,0,0,0,0
+Recruiter,0,0,0,0,1,0,0,0,0,0,0,0
+Vacancy_Source,0,0,0,0,0,0,1,0,0,0,0,0
+LLM_Provider,0,0,0,0,0,1,1,0,1,0,1,0
+Document_Store,0,0,0,0,0,1,0,0,0,0,0,0
+Resume_Parser,0,0,0,0,0,0,0,1,0,0,0,0
+Vacancy_Normalizer,0,0,0,0,0,0,0,1,0,0,0,0
+Fact_Store,0,0,0,0,0,0,0,0,1,0,0,0
+Matcher_Scorer,0,0,0,0,0,0,0,0,0,1,1,0
+Safety_Gate,0,0,0,0,0,0,0,0,0,0,0,1
+Explanation_Service,0,0,0,0,0,0,0,0,0,0,0,1
+Ranking_UI,0,1,0,0,0,0,0,0,0,0,0,0
